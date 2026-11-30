@@ -1,0 +1,15 @@
+[
+  {
+    "date": "2026-12-01",
+    "publishTime": "2026-12-01 06:40:18",
+    "publishTimeRaw": "2026/12/01 06:40:18",
+    "currency": "USD",
+    "buying": "664.18",
+    "cashBuying": "664.18",
+    "selling": "666.97",
+    "cashSelling": "666.97",
+    "middle": "670.8",
+    "source": "https://www.bankofchina.com/sourcedb/whpj/enindex_1619.html",
+    "capturedAtUtc": "2026-11-30 22:58:42"
+  }
+]
