@@ -50,5 +50,18 @@
     "middle": "670.52",
     "source": "https://www.bankofchina.com/sourcedb/whpj/enindex_1619.html",
     "capturedAtUtc": "2026-12-03 11:55:59"
+  },
+  {
+    "date": "2026-12-04",
+    "publishTime": "2026-12-04 15:34:38",
+    "publishTimeRaw": "2026/12/04 15:34:38",
+    "currency": "USD",
+    "buying": "666.13",
+    "cashBuying": "666.13",
+    "selling": "668.94",
+    "cashSelling": "668.94",
+    "middle": "670.5",
+    "source": "https://www.bankofchina.com/sourcedb/whpj/enindex_1619.html",
+    "capturedAtUtc": "2026-12-04 07:36:51"
   }
 ]
